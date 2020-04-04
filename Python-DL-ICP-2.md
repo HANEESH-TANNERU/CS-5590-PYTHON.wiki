@@ -32,5 +32,5 @@ Here i have increased the number of hidden layers to 4 and used the activation f
 
 ![](https://github.com/HANEESH-TANNERU/CS-5590-PYTHON/blob/master/DL_icp2/DL_ICP2/7.PNG)
 
-In the previous model i have scaled the data before building the model, compiling and fitting it. In this question i have removed the scaling and we can observer in the output that loss is increased to '12.50' from '0.27' and also the accuracy is decreased. So in order to achieve high accuracy and low loss we need to scale the data before building the model.
+In the previous model i have scaled the data before building the model, compiling and fitting it. In this question i have removed the scaling and we can observer in the output that loss is increased to '11.44' from '0.185' and also the accuracy is decreased. So in order to achieve high accuracy and low loss we need to scale the data before building the model.
 
