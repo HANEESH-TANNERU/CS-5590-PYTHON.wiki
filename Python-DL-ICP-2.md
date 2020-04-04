@@ -1,8 +1,8 @@
 # Name:
-Vishnu vardhan reddy Manne
+Sai Haneesh Tanneru
 
 # Class ID:
-15
+14
 
 ### 1. Using the history object in the source code, plot the loss and accuracy for both training data and validation data.
 
