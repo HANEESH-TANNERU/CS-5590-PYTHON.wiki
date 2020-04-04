@@ -1,6 +1,8 @@
-python deep learning ICP1
+Python Deep Learning 
 
 SAI HANEESH TANNERU
+
+ICP1
 
 In this lesson, we are going to have an introduction to Deep Learning programming on Keras. Before to that, we will introduce some of the applications of the Deep Learning in the area of vision and NLP.
 
@@ -26,3 +28,4 @@ Programming elements: Keras Basics Source In class programming:
 ![](https://github.com/HANEESH-TANNERU/CS-5590-PYTHON/blob/master/DL_icp1/icp2_3.PNG)
 
 ![](https://github.com/HANEESH-TANNERU/CS-5590-PYTHON/blob/master/DL_icp1/icp2_4.PNG)
+
