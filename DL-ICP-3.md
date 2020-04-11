@@ -42,7 +42,7 @@ In class programming:
 
 ![](https://github.com/HANEESH-TANNERU/CS-5590-PYTHON/blob/master/DL_ICP3/images/7.PNG)
 
-4.Plot loss and accuracy in Tensorboard. • Have loaded the logs into the specified folder in the drive and downloaded it into the local.
+3.Plot loss and accuracy in Tensorboard. • Have loaded the logs into the specified folder in the drive and downloaded it into the local.
 • Then I have installed the tensorboard
 • Then I have used the tensorboard command to plot the loss and accuracy.
 • In the http://desktop-65k0nau:6006/#scalars we will get our plots for accuracy and loss.
